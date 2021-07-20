@@ -8,4 +8,4 @@ There are some rules behind the scene:
 
 If you are interested in that game online, please download the application for your favorite device
 [https://telegram.org/apps](https://telegram.org/apps)
-And find that bot on Telegram as [https://t.me/CreativeTradeInBot](@CreativeTradeInBot)
+And find that bot on Telegram as [@CreativeTradeInBot](https://t.me/CreativeTradeInBot)
