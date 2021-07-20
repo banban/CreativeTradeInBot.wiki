@@ -6,6 +6,9 @@ There are some rules behind the scene:
 * Private content (file) is available only after transferring item ownership to a new owner.
 * The winner is the owner with a maximum number of trades in history OR acquiring the highest value item.
 
+Some screenshots
+![](https://github.com/banban/CreativeTradeInBot/blob/main/images/bot3_pages.PNG)
 If you are interested in that game online, please download the application for your favorite device
 [https://telegram.org/apps](https://telegram.org/apps)
 And find that bot on Telegram as [@CreativeTradeInBot](https://t.me/CreativeTradeInBot)
+
