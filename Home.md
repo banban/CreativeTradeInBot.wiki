@@ -1,0 +1,8 @@
+Welcome to the CreativeTradeInBot wiki!
+There are some rules behind the scene:
+* Bot represents many owners, but each owner can have only one item at the same time.
+* Owners can advertise their items externally. The bot will process provided deep links from external redirects.
+* Comprehensive search by pages. Owners can see details and photos of other items and choose which one to trade-in with.
+* Private content (file) is available only after transferring item ownership to a new owner.
+* The winner is the owner with a maximum number of trades in history OR acquiring the highest value item.
+
