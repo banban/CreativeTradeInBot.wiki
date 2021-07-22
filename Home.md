@@ -12,3 +12,7 @@ If you are interested in that game online, please download the application for y
 [https://telegram.org/apps](https://telegram.org/apps)
 And find that bot on Telegram as [@CreativeTradeInBot](https://t.me/CreativeTradeInBot)
 
+Conceptual diagram
+![](https://github.com/banban/CreativeTradeInBot/blob/main/images/Creative%20Tradin%20Process.png)
+Implementation
+![](https://github.com/banban/CreativeTradeInBot/blob/main/images/Creative%20Tradin%20Bot%20Implementation.png)
